@@ -1,0 +1,2 @@
+
+[{"identifier":"1:1:kbd","name":"Keyboard","type":"keyboard","product":1,"vendor":2,"xkb_active_layout_name":"English","libinput":{"send_events":"enabled"}},{"identifier":"2","name":"mouse","type":"pointer","product":3,"vendor":4}]

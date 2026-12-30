@@ -1,0 +1,4 @@
+{"version":1,"click_events":true}
+[
+[{"full_text":"hello","name":"n1","urgt":true,"color":"#ff0000","rator":false,"min_width":10}],
+[{"full_text":"b","short_text":"c","border":"#00ff00","align":"center"}],

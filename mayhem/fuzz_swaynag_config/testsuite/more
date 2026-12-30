@@ -1,0 +1,7 @@
+font=pango:Sans 12
+button=Yes
+button-no-terminal=No
+border-bottom-size=3
+dismiss-button=X
+[error]
+anchors=left

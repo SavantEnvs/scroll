@@ -1,0 +1,8 @@
+# comment
+background=112233
+text=ffff
+[mytype]
+message=hello
+button-padding=7
+layer=overlay
+edge=top

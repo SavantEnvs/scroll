@@ -1,0 +1,1 @@
+{"mode":"default","bindings":[{"command":"exec foo","event_state_mask":["Mod4"],"flags":["release"],"input_code":0,"symbol":"a","input_type":"keyboard","trigger":"press"},{"command":"x","flags":[],"input_code":38,"input_type":"mouse"}]}

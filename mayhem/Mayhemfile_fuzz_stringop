@@ -1,0 +1,9 @@
+project: savantenvs/scroll
+target: fuzz_stringop
+testsuite:
+  - https://$MAYHEM_DOMAIN/$MAYHEM_PROJECT/$MAYHEM_TARGET/testsuite.tar
+  - file://mayhem/fuzz_stringop/testsuite
+cmds:
+  - cmd: /mayhem/fuzz_stringop
+    libfuzzer: true
+    timeout: 5
